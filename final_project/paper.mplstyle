@@ -1,0 +1,70 @@
+# paper.mplstyle -- figure style for JWST proposal / journal figures.
+#
+#   import matplotlib.pyplot as plt
+#   plt.style.use("paper.mplstyle")            # path, or just the name once
+#                                              # it is in stylelib (see below)
+#   plt.style.use(["paper.mplstyle", {"figure.figsize": (6, 4)}])   # override
+#
+# To use it by bare name from anywhere, copy it into matplotlib's stylelib:
+#   python -c "import matplotlib as m,os;print(os.path.join(m.get_configdir(),'stylelib'))"
+# then plt.style.use("paper").
+
+# ---- text -----------------------------------------------------------
+font.family:        Times New Roman
+mathtext.fontset:   stix
+font.size:          18
+axes.labelsize:     26
+axes.titlesize:     22
+xtick.labelsize:    18
+ytick.labelsize:    18
+legend.fontsize:    17
+
+# ---- frame: closed box, ticks inward on all four sides ---------------
+axes.linewidth:     1.0
+axes.grid:          False
+xtick.direction:    in
+ytick.direction:    in
+xtick.top:          True
+ytick.right:        True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.size:   8.0
+ytick.major.size:   8.0
+xtick.minor.size:   4.5
+ytick.minor.size:   4.5
+xtick.major.width:  1.0
+ytick.major.width:  1.0
+xtick.minor.width:  0.8
+ytick.minor.width:  0.8
+xtick.major.pad:    5
+ytick.major.pad:    5
+
+# ---- lines and markers ----------------------------------------------
+lines.linewidth:        2.2
+lines.markersize:       7.0
+lines.markeredgewidth:  1.6
+errorbar.capsize:       0
+
+# ---- colour cycle ----------------------------------------------------
+# blue, orange, purple, green, grey  (crimson #9E1B32 is reserved for emphasis)
+axes.prop_cycle: cycler('color', ['3A6BA5', 'DD5B3B', '7B5EA7', '4C8C5A', '6E6E6E'])
+
+# ---- legend: no box, it competes with the frame ----------------------
+legend.frameon:      False
+legend.handlelength: 2.4
+legend.labelspacing: 0.45
+
+# ---- output ----------------------------------------------------------
+figure.figsize:  8.2, 5.7
+figure.dpi:      110
+savefig.dpi:     300
+savefig.bbox:    tight
+pdf.fonttype:    42
+ps.fonttype:     42
+
+# Project text rendering: Times-compatible LaTeX; mathtext applies only without TeX.
+text.usetex: True
+text.latex.preamble: \usepackage{mathptmx}
+font.serif: Times New Roman, Times
+axes.spines.top: True
+axes.spines.right: True

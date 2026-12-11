@@ -1,0 +1,14 @@
+deprecated/
+literature/
+posterior_demo/
+proposal/
+final_thesis_plan/
+fsps_data/*/
+fsps_data/README.md
+experiments/*/
+desi_data/
+desi_fitting/
+visuals/figures/
+visuals/data/
+__pycache__/
+CLAUDE.md

@@ -1,0 +1,18 @@
+{
+  "name": "deep128_n4096",
+  "hidden_dims": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "activation": "silu",
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "max_epochs": 1500,
+  "patience": 100,
+  "seed": 507,
+  "dataset": "fsps_data/data/size_study_4096",
+  "device": "cpu",
+  "output_base": "experiments/learning_curve"
+}
